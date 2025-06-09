@@ -24,7 +24,7 @@ return {
 }
 ```
 
-Plugin code can be found in any plugins you want to install. You can use (this migration guide)[https://lazy.folke.io/usage/migration] for plugins that requires any other managers.
+Plugin code can be found in any plugins you want to install. You can use [this migration guide](https://lazy.folke.io/usage/migration) for plugins that requires any other managers.
 
 ## New file
 In the new file, create a return statement
